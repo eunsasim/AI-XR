@@ -1,0 +1,6 @@
+{
+  "name": "마음쉼터 XR (Maeum Sanctuary)",
+  "description": "지친 마음을 감싸는 XR 치유 명상 공간과 따뜻한 AI 심리 상담, 24시간 생명존중 연결 플랫폼",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
